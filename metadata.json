@@ -1,0 +1,6 @@
+{
+  "name": "EduFlow",
+  "description": "Organizador de estudos inteligente com gerenciamento de horários, materiais e tutor de IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
